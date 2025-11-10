@@ -1,0 +1,10 @@
+langgraph
+langsmith
+langchain
+langchain-openai
+python-dotenv
+IPython
+langchain-community
+arxiv
+wikipedia
+streamlit
